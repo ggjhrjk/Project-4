@@ -23,17 +23,20 @@
             padding: 30px;
             margin-top: 50px;
         }
-        .card {
+        /* Custom Equal Card Styling */
+        .destination-card {
             background: rgba(255, 255, 255, 0.1);
             border: 1px solid rgba(255, 255, 255, 0.2);
             color: white;
-            transition: 0.3s;
-            padding: 15px;
-            border-radius: 12px;
+            transition: all 0.3s ease;
+            border-radius: 15px;
+            padding: 20px;
+            backdrop-filter: blur(5px);
         }
-        .card:hover {
-            background: rgba(255, 255, 255, 0.25);
+        .destination-card:hover {
+            background: rgba(255, 255, 255, 0.2);
             transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
         }
     </style>
 </head>
@@ -60,54 +63,125 @@
     </div>
 </nav>
 
-<div class="container mt-5" style="color:orange">
-    <h1>Popular Destinations</h1>
-</div>
-
-<div class="container-fluid mt-3">
-    <div class="row justify-content-center text-center g-3">
-        <div class="col-lg-3">
-            <div class="card">
-                <h2 style="color:yellow">Thailand</h2>
-                <p>Explore the vibrant street life, golden temples, and the crystal-clear beaches.</p>
-                <a href="https://www.tourismthailand.org" target="_blank" class="btn btn-sm btn-light">View Details</a>
+<!-- Section 1: Popular Destinations (3 in a Row) -->
+<div class="container mt-5">
+    <h1 style="color:orange" class="fw-bold mb-4">Popular Destinations</h1>
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="destination-card h-100 d-flex flex-column justify-content-between text-center">
+                <div>
+                    <h2 style="color:yellow" class="fw-bold">Thailand</h2>
+                    <p>Explore the vibrant street life, golden temples, and crystal-clear beaches of the Land of Smiles.</p>
+                </div>
+                <div class="mt-3">
+                    <a href="https://www.tourismthailand.org" target="_blank" class="btn btn-light w-100 fw-semibold">View Details</a>
+                </div>
             </div>
         </div>
-        <div class="col-lg-3">
-            <div class="card">
-                <h2 style="color:yellow">Malaysia</h2>
-                <p>Experience the perfect mix of modern skylines and ancient rainforests in Truly Asia.</p>
-                <a href="https://www.malaysia.travel" target="_blank" class="btn btn-sm btn-light">View Details</a>
+        <div class="col-md-4">
+            <div class="destination-card h-100 d-flex flex-column justify-content-between text-center">
+                <div>
+                    <h2 style="color:yellow" class="fw-bold">Malaysia</h2>
+                    <p>Experience the perfect mix of modern skylines and ancient rainforests in Truly Asia.</p>
+                </div>
+                <div class="mt-3">
+                    <a href="https://www.malaysia.travel" target="_blank" class="btn btn-light w-100 fw-semibold">View Details</a>
+                </div>
             </div>
         </div>
-        <div class="col-lg-3">
-            <div class="card">
-                <h2 style="color:yellow">Singapore</h2>
-                <p>Step into the future with world-class gardens, iconic architecture, and diverse culture.</p>
-                <a href="https://www.visitsingapore.com" target="_blank" class="btn btn-sm btn-light">View Details</a>
+        <div class="col-md-4">
+            <div class="destination-card h-100 d-flex flex-column justify-content-between text-center">
+                <div>
+                    <h2 style="color:yellow" class="fw-bold">Singapore</h2>
+                    <p>Step into the future with world-class gardens, iconic architecture, and diverse culture.</p>
+                </div>
+                <div class="mt-3">
+                    <a href="https://www.visitsingapore.com" target="_blank" class="btn btn-light w-100 fw-semibold">View Details</a>
+                </div>
             </div>
         </div>
     </div>
 </div>
 
-<div class="container mt-5" style="color:orange">
-    <h1>Suggested for You</h1>
-</div>
+<!-- Section 2: Suggested for You (3 x 2 Grid = 6 Cards) -->
+<div class="container mt-5">
+    <h1 style="color:orange" class="fw-bold mb-4">Suggested for You</h1>
+    <div class="row g-4">
+        <!-- Row 1 (3 Cards) -->
+        <div class="col-md-4">
+            <div class="destination-card h-100 d-flex flex-column justify-content-between text-center">
+                <div>
+                    <h3 style="color:yellow" class="fw-bold">Kerala</h3>
+                    <p>Relax in the peaceful backwaters and enjoy nature's own country.</p>
+                </div>
+                <div class="mt-3">
+                    <a href="https://www.keralatourism.org" target="_blank" class="btn btn-light w-100 fw-semibold">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="destination-card h-100 d-flex flex-column justify-content-between text-center">
+                <div>
+                    <h3 style="color:yellow" class="fw-bold">Goa</h3>
+                    <p>Sun, sand, and the endless blue—feel the vibes of India's party capital.</p>
+                </div>
+                <div class="mt-3">
+                    <a href="https://www.goatourism.gov.in" target="_blank" class="btn btn-light w-100 fw-semibold">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="destination-card h-100 d-flex flex-column justify-content-between text-center">
+                <div>
+                    <h3 style="color:yellow" class="fw-bold">Madurai</h3>
+                    <p>Experience the divine energy and architectural marvel of the Temple City.</p>
+                </div>
+                <div class="mt-3">
+                    <a href="https://madurai.nic.in/tourism" target="_blank" class="btn btn-light w-100 fw-semibold">View Details</a>
+                </div>
+            </div>
+        </div>
 
-<div class="container-fluid mt-3">
-    <div class="row justify-content-center text-center g-3">
-        <div class="col-lg-3"><div class="card"><h3 style="color:yellow">Kerala</h3><p>Relax in the peaceful backwaters.</p><a href="https://www.keralatourism.org" target="_blank" class="btn btn-sm btn-light">View Details</a></div></div>
-        <div class="col-lg-3"><div class="card"><h3 style="color:yellow">Goa</h3><p>Sun, sand, and the endless blue vibes.</p><a href="https://www.goatourism.gov.in" target="_blank" class="btn btn-sm btn-light">View Details</a></div></div>
-        <div class="col-lg-3"><div class="card"><h3 style="color:yellow">Madurai</h3><p>Experience the divine energy of the Temple City.</p><a href="https://madurai.nic.in/tourism" target="_blank" class="btn btn-sm btn-light">View Details</a></div></div>
-        <div class="col-lg-3"><div class="card"><h3 style="color:yellow">Ooty</h3><p>Walk through lush green tea estates.</p><a href="https://nilgiris.nic.in/tourism" target="_blank" class="btn btn-sm btn-light">View Details</a></div></div>
-        <div class="col-lg-3"><div class="card"><h3 style="color:yellow">Rameshwaram</h3><p>Where spirituality meets the ocean edge.</p><a href="https://ramanathapuram.nic.in/tourism" target="_blank" class="btn btn-sm btn-light">View Details</a></div></div>
-        <div class="col-lg-3"><div class="card"><h3 style="color:yellow">Munnar</h3><p>Rolling hills and tea plantations.</p><a href="https://www.munnar.com" target="_blank" class="btn btn-sm btn-light">View Details</a></div></div>
+        <!-- Row 2 (3 Cards) -->
+        <div class="col-md-4">
+            <div class="destination-card h-100 d-flex flex-column justify-content-between text-center">
+                <div>
+                    <h3 style="color:yellow" class="fw-bold">Ooty</h3>
+                    <p>Walk through lush green tea estates and breathe fresh mountain air.</p>
+                </div>
+                <div class="mt-3">
+                    <a href="https://nilgiris.nic.in/tourism" target="_blank" class="btn btn-light w-100 fw-semibold">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="destination-card h-100 d-flex flex-column justify-content-between text-center">
+                <div>
+                    <h3 style="color:yellow" class="fw-bold">Rameshwaram</h3>
+                    <p>Where the land ends and spirituality begins at the edge of the ocean.</p>
+                </div>
+                <div class="mt-3">
+                    <a href="https://ramanathapuram.nic.in/tourism" target="_blank" class="btn btn-light w-100 fw-semibold">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="destination-card h-100 d-flex flex-column justify-content-between text-center">
+                <div>
+                    <h3 style="color:yellow" class="fw-bold">Munnar</h3>
+                    <p>Wake up to rolling hills and a blanket of green tea plantations.</p>
+                </div>
+                <div class="mt-3">
+                    <a href="https://www.munnar.com" target="_blank" class="btn btn-light w-100 fw-semibold">View Details</a>
+                </div>
+            </div>
+        </div>
     </div>
 </div>
 
-<div class="container mt-4 d-flex justify-content-between px-5">
-    <a href="login.html" class="btn btn-primary btn-lg">Login --&gt;</a>
+<div class="container mt-5 d-flex justify-content-between">
     <a href="index.html" class="btn btn-danger btn-lg">&lt;-- Back</a>
+    <a href="login.html" class="btn btn-primary btn-lg">Login --&gt;</a>
 </div>
 
 <footer>
